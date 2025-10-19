@@ -4,7 +4,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 public class Vol {
-    private  int id ;
+    private  String id ;
     private String origine ;
     private String destination ;
     private LocalDate date ;
@@ -13,8 +13,19 @@ public class Vol {
     private int    placesDisponibles ;
     private List<Observateur> observateurs  =  new ArrayList<Observateur>();
 
+    public Vol(String id, String origine, String destination, LocalDate date, LocalTime heure,  CompagnieAerienne compagnie, int placesDisponibles, List<Observateur> observateurs) {
+        this.id = id;
+        this.origine = origine;
+        this.destination = destination;
+        this.date = date;
+        this.heure = heure;
+        this.compagnie = compagnie;
+        this.placesDisponibles = placesDisponibles;
+        this.observateurs = observateurs;
+    }
 
-    public int getId() {
+
+    public String getId() {
         return id;
     }
 
@@ -39,7 +50,7 @@ public class Vol {
     public List<Observateur> getObservateurs() {
         return observateurs;
     }
-    public void setId(int id) {
+    public void setId(String id) {
         this.id = id;
     }
     public void setDate(LocalDate date) {
@@ -61,7 +72,17 @@ public class Vol {
         this.observateurs = observateurs;
     }
 
+    public void reserverPlace() {
 
+    }
+
+    public void annulerPlace() {
+
+    }
+
+    public void disponible () {
+
+    }
 
 
 }
