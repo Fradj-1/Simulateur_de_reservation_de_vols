@@ -1,0 +1,2 @@
+public class VolLowCost {
+}
